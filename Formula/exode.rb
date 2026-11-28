@@ -1,4 +1,4 @@
-# ExodeUI CLI. Tap: brew install fridayowl/exode/exode
+# ExodeUI CLI. Tap: brew tap fridayowl/exode && brew trust fridayowl/exode && brew install exode
 # Updated by cli/packaging/update-formula.mjs on each release.
 class Exode < Formula
   desc "Create, preview, test and ship interactive motion on the ExodeUI engine"

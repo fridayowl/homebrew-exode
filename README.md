@@ -3,7 +3,7 @@
 Homebrew tap for the [ExodeUI CLI](https://exodeui.com/cli).
 
 ```
-brew install fridayowl/exode/exode
+brew tap fridayowl/exode && brew trust fridayowl/exode && brew install exode
 exode login
 ```
 
