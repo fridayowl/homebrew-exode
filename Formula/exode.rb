@@ -3,8 +3,8 @@
 class Exode < Formula
   desc "Create, preview, test and ship interactive motion on the ExodeUI engine"
   homepage "https://exodeui.com/cli"
-  url "https://registry.npmjs.org/@exodeui/cli/-/cli-2.2.0.tgz"
-  sha256 "4770ee8e0538e0b3c122588952dfb79406f7945db0bdddcb394f7d10d150aa44"
+  url "https://registry.npmjs.org/@exodeui/cli/-/cli-2.4.0.tgz"
+  sha256 "d822bf0a8ac178c060dafb060e9c1518f6e61b243a08c7e4989a73d6e16d2e9c"
   license :cannot_represent
 
   depends_on "node"
